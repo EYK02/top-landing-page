@@ -99,3 +99,33 @@ nav > a {
     padding: 20px;
     margin: 20px;
 }
+
+/* ILLUSTRATIONS */
+
+.illustration {
+    text-align: center;
+    padding: 50px;
+}
+
+.card-container {
+    display: flex;
+    gap: 16px;
+    padding: 50px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.place_holder_image {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    border-color: #3882F6;
+    border-style: solid;
+}
+
